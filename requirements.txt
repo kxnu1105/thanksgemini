@@ -1,0 +1,6 @@
+streamlit
+pandas
+yfinance
+prophet
+feedparser
+plotly
